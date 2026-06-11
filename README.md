@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Jewellery App
 
 This workspace contains two separate React + Vite projects:
@@ -35,3 +36,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# TIMEVISTA
+TimeVista offers timeless watches blending style and precision. Explore moments crafted just for you
+>>>>>>> f249e546cd6dccc8707747cca10c6809ecf887f5
