@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# Jewellery App
+# Watches 
 
 This workspace contains two separate React + Vite projects:
 
