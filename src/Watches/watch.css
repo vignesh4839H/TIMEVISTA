@@ -1,0 +1,455 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffaf5;
+  color: #222;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+}
+
+.hamburger {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.cart-btn {
+  background: #b8860b;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+}
+
+/* NAVBAR */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: #b8860b;
+  font-size: 28px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+  background-image: url("https://www.casio.com/content/dam/casio/product-info/locales/in/en/timepiece/product/watch/E/EF/EFS/EFS-S570DB-2A/assets/EFS-S570DB-2A_2.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 8%;
+  color: white;
+}
+
+.overlay h1 {
+  font-size: 60px;
+  width: 600px;
+}
+
+.overlay p {
+  margin: 20px 0;
+  width: 500px;
+  line-height: 1.6;
+}
+
+.overlay button {
+  width: 220px;
+  padding: 15px;
+  border: none;
+  background: #b8860b;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* COLLECTIONS */
+
+.collections {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.collections h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.collection-cards {
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  flex: 1;
+}
+
+.card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.card h3 {
+  padding: 20px;
+}
+
+/* FEATURED */
+
+.featured {
+  padding: 80px 8%;
+  background: #f8f2ea;
+  text-align: center;
+}
+
+.featured h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.featured-grid {
+  display: flex;
+  gap: 30px;
+}
+
+.featured-card {
+  background: white;
+  padding-bottom: 20px;
+  flex: 1;
+}
+
+.featured-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.featured-card h3 {
+  margin-top: 15px;
+}
+
+.featured-card p {
+  color: #b8860b;
+  margin-top: 10px;
+}
+
+/* ABOUT */
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 80px 8%;
+}
+
+.about img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  line-height: 1.8;
+}
+
+/* REVIEWS */
+
+.reviews {
+  padding: 80px 8%;
+  background: #f8f2ea;
+  text-align: center;
+}
+
+.reviews h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.review-container {
+  display: flex;
+  gap: 30px;
+}
+
+.review-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.review-card p {
+  line-height: 1.6;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.newsletter h2 {
+  font-size: 40px;
+}
+
+.newsletter p {
+  margin: 20px 0;
+}
+
+.newsletter-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.newsletter-box input {
+  width: 300px;
+  padding: 15px;
+}
+
+.newsletter-box button {
+  padding: 15px 30px;
+  border: none;
+  background: #b8860b;
+  color: white;
+  cursor: pointer;
+}
+
+/* FOOTER */
+
+.footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.footer h2 {
+  color: #b8860b;
+  margin-bottom: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .hamburger{
+    display:block;
+  }
+
+  .nav-links{
+    display:none;
+    flex-direction:column;
+    width:100%;
+    margin-top:20px;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+
+
+  .overlay h1 {
+    font-size: 38px;
+    width: 100%;
+  }
+
+  .overlay p {
+    width: 100%;
+  }
+
+  .collection-cards,
+  .featured-grid,
+  .review-container,
+  .about {
+    flex-direction: column;
+  }
+
+  .about img {
+    width: 100%;
+  }
+
+  .newsletter-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter-box input {
+    width: 100%;
+  }
+}
+.contact{
+  padding:80px 8%;
+  text-align:center;
+}
+
+.contact h2{
+  margin-bottom:30px;
+  font-size:40px;
+}
+
+.contact-form{
+  max-width:600px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:15px;
+  border:1px solid #ccc;
+}
+
+.contact-form textarea{
+  height:150px;
+}
+
+.contact-form button{
+  padding:15px;
+  background:#b8860b;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+.add-cart-btn {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #b8860b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.add-cart-btn:hover {
+  background: #926b08;
+}
+
+.cart-panel {
+  position: fixed;
+  right: 20px;
+  top: 90px;
+  width: 280px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,.2);
+  z-index: 2000;
+}
+
+.cart-panel h3 {
+  margin-bottom: 15px;
+}
+
+.close-cart {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #b8860b;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.card,
+.featured-card {
+  transition: 0.5s;
+}
+
+.card:hover,
+.featured-card:hover {
+  transform: translateY(-10px);
+}
+
+.card img,
+.featured-card img {
+  transition: 0.5s;
+}
+
+.card:hover img,
+.featured-card:hover img {
+  transform: scale(1.08);
+}
+
+.hero {
+  background-attachment: fixed;
+}
+.featured-card,
+.card,
+.review-card {
+  transition: 0.5s;
+}
+
+.featured-card:hover,
+.card:hover,
+.review-card:hover {
+  transform: translateY(-12px);
+}
+
+.featured-card img,
+.card img {
+  transition: 0.5s;
+}
+
+.featured-card:hover img,
+.card:hover img {
+  transform: scale(1.08);
+}
+
+.hero {
+  background-attachment: fixed;
+}
+
+html {
+  scroll-behavior: smooth;
+}
